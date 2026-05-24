@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">VaR model validation summary</title>
+  <desc id="desc">Expected and observed exception rates at five confidence levels for 1004 daily backtest observations, with a green Basel-style 99 percent assessment.</desc>
+  <rect width="1200" height="680" fill="#ffffff"/>
+  <style>
+    .title { font: 700 28px Arial, sans-serif; fill: #102a43; }
+    .subtitle { font: 400 14px Arial, sans-serif; fill: #627d98; }
+    .axis { font: 400 13px Arial, sans-serif; fill: #627d98; }
+    .label { font: 600 14px Arial, sans-serif; fill: #243b53; }
+    .value { font: 600 12px Arial, sans-serif; fill: #243b53; }
+    .metric-label { font: 600 12px Arial, sans-serif; fill: #627d98; letter-spacing: 0.05em; }
+    .metric-value { font: 700 27px Arial, sans-serif; fill: #102a43; }
+    .metric-note { font: 400 12px Arial, sans-serif; fill: #627d98; }
+  </style>
+
+  <text class="title" x="56" y="52">Historical VaR Backtesting: Exception Rate Validation</text>
+  <text class="subtitle" x="56" y="80">Citi (C) daily returns | 252-day rolling window | 1,004 out-of-sample observations</text>
+
+  <rect x="834" y="42" width="16" height="16" rx="3" fill="#2f80ed"/>
+  <text class="label" x="860" y="55">Expected rate</text>
+  <rect x="1010" y="42" width="16" height="16" rx="3" fill="#16a085"/>
+  <text class="label" x="1036" y="55">Observed rate</text>
+
+  <line x1="82" y1="132" x2="1150" y2="132" stroke="#e6edf3"/>
+  <line x1="82" y1="205" x2="1150" y2="205" stroke="#e6edf3"/>
+  <line x1="82" y1="278" x2="1150" y2="278" stroke="#e6edf3"/>
+  <line x1="82" y1="351" x2="1150" y2="351" stroke="#e6edf3"/>
+  <line x1="82" y1="424" x2="1150" y2="424" stroke="#bcccdc"/>
+
+  <text class="axis" x="48" y="136">10%</text>
+  <text class="axis" x="56" y="209">7.5%</text>
+  <text class="axis" x="56" y="282">5.0%</text>
+  <text class="axis" x="56" y="355">2.5%</text>
+  <text class="axis" x="66" y="428">0%</text>
+
+  <rect x="142" y="132" width="39" height="292" rx="4" fill="#2f80ed"/>
+  <rect x="187" y="139" width="39" height="285" rx="4" fill="#16a085"/>
+  <text class="value" x="142" y="123">10.00%</text>
+  <text class="value" x="184" y="130">9.76%</text>
+  <text class="label" x="155" y="452">90%</text>
+
+  <rect x="340" y="278" width="39" height="146" rx="4" fill="#2f80ed"/>
+  <rect x="385" y="284" width="39" height="140" rx="4" fill="#16a085"/>
+  <text class="value" x="336" y="268">5.00%</text>
+  <text class="value" x="382" y="274">4.78%</text>
+  <text class="label" x="353" y="452">95%</text>
+
+  <rect x="538" y="351" width="39" height="73" rx="4" fill="#2f80ed"/>
+  <rect x="583" y="345" width="39" height="79" rx="4" fill="#16a085"/>
+  <text class="value" x="533" y="341">2.50%</text>
+  <text class="value" x="579" y="335">2.69%</text>
+  <text class="label" x="544" y="452">97.5%</text>
+
+  <rect x="736" y="395" width="39" height="29" rx="4" fill="#2f80ed"/>
+  <rect x="781" y="378" width="39" height="46" rx="4" fill="#16a085"/>
+  <text class="value" x="731" y="385">1.00%</text>
+  <text class="value" x="778" y="368">1.59%</text>
+  <text class="label" x="750" y="452">99%</text>
+
+  <rect x="934" y="409" width="39" height="15" rx="4" fill="#2f80ed"/>
+  <rect x="979" y="398" width="39" height="26" rx="4" fill="#16a085"/>
+  <text class="value" x="929" y="399">0.50%</text>
+  <text class="value" x="976" y="388">0.90%</text>
+  <text class="label" x="940" y="452">99.5%</text>
+
+  <rect x="56" y="504" width="340" height="118" rx="12" fill="#f4f8fc" stroke="#d9e2ec"/>
+  <text class="metric-label" x="80" y="535">99% VAR EXCEPTIONS</text>
+  <text class="metric-value" x="80" y="571">16 / 10.04</text>
+  <text class="metric-note" x="80" y="597">observed / expected exceedances</text>
+
+  <rect x="430" y="504" width="340" height="118" rx="12" fill="#f4f8fc" stroke="#d9e2ec"/>
+  <text class="metric-label" x="454" y="535">KUPIEC P-VALUE AT 99%</text>
+  <text class="metric-value" x="454" y="571">0.0818</text>
+  <text class="metric-note" x="454" y="597">no rejection at the 5% level</text>
+
+  <rect x="804" y="504" width="340" height="118" rx="12" fill="#edfdf5" stroke="#74c69d"/>
+  <text class="metric-label" x="828" y="535">TRAFFIC-LIGHT RESULT</text>
+  <text x="828" y="571" style="font:700 27px Arial,sans-serif;fill:#087f5b;">GREEN ZONE</text>
+  <text class="metric-note" x="828" y="597">99% VaR, thresholds scaled for sample size</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" role="img" aria-labelledby="title desc">
+  <title id="title">Expected monthly portfolio returns under stress scenarios</title>
+  <desc id="desc">Ten Fama-French factor-shock scenarios including four historical crises. Market Crash is the worst outcome at negative 23.09 percent and Economic Recovery is the best outcome at positive 15.09 percent.</desc>
+  <rect width="1240" height="760" fill="#ffffff"/>
+  <style>
+    .title { font: 700 28px Arial, sans-serif; fill: #102a43; }
+    .subtitle { font: 400 14px Arial, sans-serif; fill: #627d98; }
+    .label { font: 500 14px Arial, sans-serif; fill: #243b53; }
+    .axis { font: 400 13px Arial, sans-serif; fill: #627d98; }
+    .value { font: 700 13px Arial, sans-serif; fill: #102a43; }
+    .legend { font: 600 13px Arial, sans-serif; fill: #334e68; }
+  </style>
+
+  <text class="title" x="46" y="48">Fama-French Stress Testing: Scenario Outcomes</text>
+  <text class="subtitle" x="46" y="75">Equal-weight NVDA / TSLA / JPM / PG portfolio | Expected monthly return from OLS factor exposures</text>
+
+  <rect x="905" y="44" width="16" height="16" rx="3" fill="#266a8f"/>
+  <text class="legend" x="932" y="57">Historical crisis</text>
+  <rect x="1057" y="44" width="16" height="16" rx="3" fill="#d97706"/>
+  <text class="legend" x="1084" y="57">Hypothetical</text>
+
+  <line x1="390" y1="106" x2="390" y2="624" stroke="#e6edf3"/>
+  <line x1="530" y1="106" x2="530" y2="624" stroke="#e6edf3"/>
+  <line x1="670" y1="106" x2="670" y2="624" stroke="#e6edf3"/>
+  <line x1="740" y1="106" x2="740" y2="624" stroke="#52606d" stroke-width="2"/>
+  <line x1="810" y1="106" x2="810" y2="624" stroke="#e6edf3"/>
+  <line x1="950" y1="106" x2="950" y2="624" stroke="#e6edf3"/>
+
+  <text class="label" x="46" y="137">Market Crash</text>
+  <rect x="417" y="115" width="323" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="408" y="134" text-anchor="end">-23.09%</text>
+
+  <text class="label" x="46" y="187">2008 Financial Crisis (Oct)</text>
+  <rect x="451" y="165" width="289" height="28" rx="4" fill="#266a8f"/>
+  <text class="value" x="442" y="184" text-anchor="end">-20.63%</text>
+
+  <text class="label" x="46" y="237">Stagflation</text>
+  <rect x="554" y="215" width="186" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="545" y="234" text-anchor="end">-13.22%</text>
+
+  <text class="label" x="46" y="287">Flight to Quality</text>
+  <rect x="572" y="265" width="168" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="563" y="284" text-anchor="end">-12.00%</text>
+
+  <text class="label" x="46" y="337">2000 Dot-Com Crash (Sep 2001)</text>
+  <rect x="575" y="315" width="165" height="28" rx="4" fill="#266a8f"/>
+  <text class="value" x="566" y="334" text-anchor="end">-11.78%</text>
+
+  <text class="label" x="46" y="387">2020 COVID Crash (Mar)</text>
+  <rect x="591" y="365" width="149" height="28" rx="4" fill="#266a8f"/>
+  <text class="value" x="582" y="384" text-anchor="end">-10.63%</text>
+
+  <text class="label" x="46" y="437">2022 Inflation Shock (Jun)</text>
+  <rect x="653" y="415" width="87" height="28" rx="4" fill="#266a8f"/>
+  <text class="value" x="644" y="434" text-anchor="end">-6.21%</text>
+
+  <text class="label" x="46" y="487">Base Case</text>
+  <rect x="740" y="465" width="34" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="783" y="484">2.41%</text>
+
+  <text class="label" x="46" y="537">Tech Bubble</text>
+  <rect x="740" y="515" width="201" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="950" y="534">14.20%</text>
+
+  <text class="label" x="46" y="587">Economic Recovery</text>
+  <rect x="740" y="565" width="211" height="28" rx="4" fill="#d97706"/>
+  <text class="value" x="960" y="584">15.09%</text>
+
+  <line x1="390" y1="624" x2="1000" y2="624" stroke="#bcccdc"/>
+  <text class="axis" x="375" y="650">-25%</text>
+  <text class="axis" x="515" y="650">-15%</text>
+  <text class="axis" x="655" y="650">-5%</text>
+  <text class="axis" x="733" y="650">0%</text>
+  <text class="axis" x="800" y="650">5%</text>
+  <text class="axis" x="937" y="650">15%</text>
+  <text class="label" x="590" y="687">Expected Monthly Return</text>
+
+  <rect x="46" y="710" width="1148" height="30" rx="6" fill="#f4f8fc"/>
+  <text class="subtitle" x="62" y="730">Historical observations use realized factor returns; hypothetical scenarios apply designed MKT, SMB, and HML shocks.</text>
+</svg>
